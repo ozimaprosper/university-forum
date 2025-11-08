@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MUNI-CAMPUS Q&A FORAM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet href="Script.js>
+</head>
+<body>
+  <header>
+    <h1 class="MUNI-CAMPUS">MUNI-CAMPUS Q&A FORAM <br>
+        Feel free to ask any Question and get immediate replies
+    </h1>
+  </header>
+
+  <section id="question-form">
+    <h2>Ask a Question</h2>
+    <input type="text" id="question-title" placeholder="Question title" />
+    <textarea id="question-body" placeholder="Describe your question..."></textarea>
+    <input type="text" id="question-tags" placeholder="#wifi #housing #academics" />
+    <button onclick="submitQuestion()">Submit</button>
+  </section>
+
+  <section id="sort-options">
+    <button onclick="sortQuestions('date')">Sort by Date</button>
+    <button onclick="sortQuestions('likes')">Sort by Popularity</button>
+  </section>
+
+  <section id="questions-list">
+    <!-- Questions will appear here -->
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

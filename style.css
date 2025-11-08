@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #2705c0;
+  display: flex;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#question-form, #sort-options, #questions-list {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  color: rgb(138, 221, 42);
+}
+
+input, textarea {
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: rgb(255, 000, 000);
+  border-radius: 5px;
+
+}
+button :hover{
+  background-color: blue;
+  transition: 0.15s;
+}
+
+.question {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+.comment {
+  margin-left: 20px;
+  padding: 5px 0;
+}
+.MUNI-CAMPUS {
+  color: goldenrod;
+}
